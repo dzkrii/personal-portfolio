@@ -10,7 +10,7 @@ COPY package.json package-lock.json ./
 RUN npm ci --no-audit --no-fund
 
 COPY . .
-RUN npm run build
+RUN npm run build && rm -f /src/dist/_headers
 
 FROM caddy:2.11.9-alpine AS runtime
 RUN addgroup -g 1001 -S portfolio && \

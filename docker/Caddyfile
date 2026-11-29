@@ -35,7 +35,7 @@
 		header @html Cache-Control "public, max-age=0, must-revalidate"
 
 		# Other static files keep the previous policy.
-		@static path *.js *.css *.png *.jpg *.jpeg *.gif *.ico *.svg *.woff *.woff2 *.ttf *.eot *.webp
+		@static path *.js *.css *.png *.jpg *.jpeg *.gif *.ico *.svg *.woff *.woff2 *.ttf *.eot *.webp *.pdf
 		header @static Cache-Control "public, no-transform"
 
 		# No SPA fallback: unknown paths must 404 (see handle_errors).
