@@ -1,0 +1,14 @@
+.git
+.github
+node_modules
+dist
+dist-ssr
+.astro
+docker/data
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+__pycache__
+*.py[cod]

@@ -1,0 +1,12 @@
+# Local override: creates a project-local `web` network and publishes
+# port 8203 on 127.0.0.1 only for local verification.
+
+services:
+  portfolio:
+    image: ghcr.io/dzkrii/personal-portfolio:${TAG:-local}
+    ports:
+      - "127.0.0.1:8203:8080"
+
+networks:
+  web:
+    external: false
