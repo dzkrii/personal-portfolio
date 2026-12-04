@@ -36,3 +36,7 @@ docker compose -f docker/compose.yml -f docker/compose.local.yml down
    }
    ```
    Internal caching headers (`/_astro/*`, `/fonts/*`, HTML `must-revalidate`, `/_headers` 404, custom `/404.html`) and compression (`gzip`) are mirrored by the container's `docker/Caddyfile`.
+## Production Deployment (OVH)
+
+The production stack is managed from the private infra repository. After a merge to main, the Docker workflow publishes the image to GHCR. For the production pull and restart procedure, see the personal stack instructions in the infra repository.
+
